@@ -61,7 +61,7 @@ void	send_signal(pid_t pid, char *bits)
 	}
 }
 
-void	dec_to_bit(pid_t pid, char c)
+void	dec_to_bit(pid_t pid, unsigned char c)
 {
 	int		i;
 	int		div;
